@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-i18n-title="meta.title">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>kiki - Connection</title>
+    <link rel="stylesheet" href="./styles/connection.css" />
+  </head>
+  <body>
+    <main class="connection-shell">
+      <div class="toolbar">
+        <button
+          class="icon-btn"
+          id="open-settings"
+          type="button"
+          aria-label="Settings"
+          data-i18n-title="actions.settings"
+        >
+          &#9881;
+        </button>
+      </div>
+
+      <p class="status-message" id="status-message" data-i18n="status.stopped">
+        Press Start when ready.
+      </p>
+
+      <footer class="action-row">
+        <button
+          class="action-btn start-btn"
+          id="start-connection"
+          type="button"
+          data-i18n="actions.start"
+        >
+          Start
+        </button>
+        <button
+          class="action-btn stop-btn"
+          id="stop-connection"
+          type="button"
+          data-i18n="actions.stop"
+        >
+          Stop
+        </button>
+      </footer>
+    </main>
+
+    <script type="module" src="./scripts/connection/index.js"></script>
+  </body>
+</html>

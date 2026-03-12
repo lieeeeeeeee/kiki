@@ -1,0 +1,43 @@
+{
+    "cmd": "DISPATCH",
+    "data": {
+        "channel_id": "1479170544191541419",
+        "message": {
+            "id": "1479358841509380269",
+            "content": "ああ",
+            "content_parsed": [
+                {
+                    "type": "text",
+                    "content": "ああ",
+                    "originalMatch": {
+                        "0": "ああ",
+                        "index": 0
+                    }
+                }
+            ],
+            "nick": "yoshida.hikaru",
+            "author_color": null,
+            "timestamp": "2026-03-06T06:03:52.974000+00:00",
+            "tts": false,
+            "mentions": [],
+            "mention_roles": [],
+            "embeds": [],
+            "attachments": [],
+            "author": {
+                "id": "1479107992115744913",
+                "username": "yoshida.hikaru",
+                "discriminator": "0",
+                "global_name": "yoshida.hikaru",
+                "avatar": null,
+                "avatar_decoration_data": null,
+                "bot": false,
+                "flags": 0,
+                "premium_type": 0
+            },
+            "pinned": false,
+            "type": 0
+        }
+    },
+    "evt": "MESSAGE_CREATE",
+    "nonce": null
+}

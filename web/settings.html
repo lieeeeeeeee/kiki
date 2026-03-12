@@ -1,0 +1,429 @@
+﻿<!doctype html>
+<html lang="en" data-i18n-title="meta.title">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>kiki - Settings</title>
+    <link rel="stylesheet" href="./styles/settings.css" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <nav class="tabs" aria-label="Settings sections">
+        <button class="tab-btn active" data-tab="general" data-i18n="tabs.general">
+          General
+        </button>
+        <button class="tab-btn" data-tab="streamkit" data-i18n="tabs.streamkit">
+          StreamKit
+        </button>
+        <button class="tab-btn" data-tab="comment" data-i18n="tabs.comment">Comment</button>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <section class="tab-content active" id="tab-general">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="general.title">General</h2>
+        </div>
+
+        <div class="section-body">
+          <div class="setting-block">
+            <label class="field-label" for="language-select" data-i18n="general.language.label">
+              Language
+            </label>
+            <select class="select-input" id="language-select">
+              <option value="en" data-i18n="general.language.options.en">English</option>
+              <option value="ja" data-i18n="general.language.options.ja">Japanese</option>
+            </select>
+          </div>
+
+          <div class="setting-block">
+            <label class="field-label" for="display-trigger" data-i18n="general.display.label">
+              Display
+            </label>
+            <div class="option-select" id="display-select">
+              <button
+                class="option-select-trigger"
+                id="display-trigger"
+                type="button"
+                aria-haspopup="listbox"
+                aria-expanded="false"
+                aria-controls="display-menu"
+              >
+                <span class="option-select-value" id="display-value">Loading displays...</span>
+                <span class="option-select-caret" aria-hidden="true"></span>
+              </button>
+              <div class="option-select-menu" id="display-menu" role="listbox" hidden></div>
+            </div>
+          </div>
+
+          <div class="message" id="general-message"></div>
+        </div>
+      </section>
+
+      <section class="tab-content" id="tab-streamkit">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="streamkit.title">StreamKit</h2>
+        </div>
+
+        <ol class="guide-list">
+          <li class="guide-step">
+            <span data-i18n="streamkit.steps.discord">
+              Launch the Discord desktop app.
+            </span>
+          </li>
+          <li class="guide-step">
+            <span data-i18n="streamkit.steps.launchPrefix">
+              Click the
+            </span>
+            <span class="guide-chip guide-chip-open" data-i18n="streamkit.openButton">
+              Open StreamKit
+            </span>
+            <span data-i18n="streamkit.steps.launchSuffix">
+              button below to open the site.
+            </span>
+          </li>
+          <li class="guide-step">
+            <span data-i18n="streamkit.steps.openPrefix">
+              Click
+            </span>
+            <span class="guide-chip guide-chip-discord">Install for XSplit</span>
+            <span data-i18n="streamkit.steps.openSuffix">
+              .
+            </span>
+          </li>
+          <li class="guide-step">
+            <span data-i18n="streamkit.steps.chatPrefix">Open</span>
+            <strong class="guide-strong">CHAT WIDGET</strong>
+            <span data-i18n="streamkit.steps.chatMiddle">and set only</span>
+            <strong class="guide-strong" data-i18n="streamkit.steps.server">Server</strong>
+            <span data-i18n="streamkit.steps.and">and</span>
+            <strong class="guide-strong" data-i18n="streamkit.steps.textChannel">
+              Text Channel
+            </strong>
+            <span data-i18n="streamkit.steps.chatSuffix">
+              .
+            </span>
+          </li>
+          <li class="guide-step">
+            <span data-i18n="streamkit.steps.copyPrefix">
+              Copy the full URL shown on the right that starts with
+            </span>
+            <span class="guide-field">https://streamkit.discord.com/overlay/chat/</span>
+          </li>
+          <li class="guide-step">
+            <span data-i18n="streamkit.steps.savePrefix">
+              Paste it into StreamKit Chat URL, then click
+            </span>
+            <span class="guide-chip guide-chip-action" data-i18n="streamkit.saveButton">
+              Save URL
+            </span>
+            <span data-i18n="streamkit.steps.saveSuffix">
+              below.
+            </span>
+          </li>
+        </ol>
+
+        <div class="section-body">
+          <div class="setting-block">
+            <div class="card-row">
+              <button class="open-btn" id="open-streamkit" data-i18n="streamkit.openButton">
+                Open StreamKit
+              </button>
+            </div>
+            <div class="message" id="streamkit-message"></div>
+          </div>
+
+          <div class="setting-block">
+            <label
+              class="field-label"
+              for="streamkit-url-input"
+              data-i18n="streamkit.urlLabel"
+            >
+              StreamKit Chat URL
+            </label>
+            <input
+              class="streamkit-url-input"
+              id="streamkit-url-input"
+              type="text"
+              inputmode="url"
+              placeholder="https://streamkit.discord.com/overlay/chat/0000000000000000000/0000000000000000000"
+              data-i18n-placeholder="streamkit.urlPlaceholder"
+            />
+            <div class="streamkit-url-actions">
+              <button
+                class="save-btn"
+                id="save-streamkit-url"
+                type="button"
+                disabled
+                data-i18n="streamkit.saveButton"
+              >
+                Save URL
+              </button>
+            </div>
+            <div class="message" id="streamkit-url-message"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="tab-content" id="tab-comment">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="comment.title">Comment</h2>
+        </div>
+
+        <div class="section-body">
+          <div class="setting-block preview-block">
+            <div class="preview-header">
+              <span class="field-label" data-i18n="comment.preview.label">Preview</span>
+            </div>
+            <p class="preview-note" data-i18n="comment.preview.note">
+              ※ フルスクリーンモードで表示されている画面にはコメントが表示されない可能性があるため、ウィンドウフルスクリーンモードの使用を推奨します。
+            </p>
+            <div class="comment-preview">
+              <div class="comment-preview-lane" id="comment-preview-lane" aria-hidden="true">
+                <div class="preview-danmaku idle" id="comment-preview-text">わこつ</div>
+              </div>
+              <button
+                class="preview-play-btn"
+                id="comment-preview-play"
+                type="button"
+                aria-label="Play"
+                data-i18n-title="comment.preview.play"
+              >
+                <span class="preview-play-icon" aria-hidden="true"></span>
+                <span class="sr-only" data-i18n="comment.preview.play">Play</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="setting-block">
+            <label class="field-label" for="normal-comment-size-trigger" data-i18n="comment.normalCommentSize.label">
+              Normal Comment Size
+            </label>
+            <div class="option-select" id="normal-comment-size-select">
+              <button
+                class="option-select-trigger"
+                id="normal-comment-size-trigger"
+                type="button"
+                aria-haspopup="listbox"
+                aria-expanded="false"
+                aria-controls="normal-comment-size-menu"
+              >
+                <span class="option-select-value" id="normal-comment-size-value">36px</span>
+                <span class="option-select-caret" aria-hidden="true"></span>
+              </button>
+              <div class="option-select-menu" id="normal-comment-size-menu" role="listbox" hidden>
+                <button class="option-select-item" type="button" data-value="20" role="option">20px</button>
+                <button class="option-select-item" type="button" data-value="24" role="option">24px</button>
+                <button class="option-select-item" type="button" data-value="28" role="option">28px</button>
+                <button class="option-select-item" type="button" data-value="32" role="option">32px</button>
+                <button class="option-select-item" type="button" data-value="36" role="option">36px</button>
+                <button class="option-select-item" type="button" data-value="40" role="option">40px</button>
+                <button class="option-select-item" type="button" data-value="44" role="option">44px</button>
+                <button class="option-select-item" type="button" data-value="48" role="option">48px</button>
+                <button class="option-select-item" type="button" data-value="56" role="option">56px</button>
+                <button class="option-select-item" type="button" data-value="64" role="option">64px</button>
+                <button class="option-select-item" type="button" data-value="72" role="option">72px</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="setting-block">
+            <label class="field-label" for="border-size-trigger" data-i18n="comment.borderSize.label">
+              Border Size
+            </label>
+            <div class="option-select" id="border-size-select">
+              <button
+                class="option-select-trigger"
+                id="border-size-trigger"
+                type="button"
+                aria-haspopup="listbox"
+                aria-expanded="false"
+                aria-controls="border-size-menu"
+              >
+                <span class="option-select-value" id="border-size-value">2px</span>
+                <span class="option-select-caret" aria-hidden="true"></span>
+              </button>
+              <div class="option-select-menu" id="border-size-menu" role="listbox" hidden>
+                <button class="option-select-item" type="button" data-value="0" role="option">0px</button>
+                <button class="option-select-item" type="button" data-value="1" role="option">1px</button>
+                <button class="option-select-item" type="button" data-value="2" role="option">2px</button>
+                <button class="option-select-item" type="button" data-value="3" role="option">3px</button>
+                <button class="option-select-item" type="button" data-value="4" role="option">4px</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="setting-block">
+            <label class="field-label" for="speed-multiplier" data-i18n="comment.speed.label">
+              Speed
+            </label>
+            <div class="range-control" id="speed-multiplier-control">
+              <div class="range-bubble" id="speed-multiplier-bubble">1.00</div>
+              <input
+                class="range-input"
+                id="speed-multiplier"
+                type="range"
+                min="0.25"
+                max="3"
+                step="0.25"
+              />
+              <div class="range-scale" aria-hidden="true">
+                <span class="range-tick" style="--tick-position: 0%"></span>
+                <span class="range-tick" style="--tick-position: 9.0909%"></span>
+                <span class="range-tick" style="--tick-position: 18.1818%"></span>
+                <span class="range-tick major" style="--tick-position: 27.2727%">
+                  <span class="range-tick-label">1.0</span>
+                </span>
+                <span class="range-tick" style="--tick-position: 36.3636%"></span>
+                <span class="range-tick" style="--tick-position: 45.4545%"></span>
+                <span class="range-tick" style="--tick-position: 54.5455%"></span>
+                <span class="range-tick major" style="--tick-position: 63.6364%">
+                  <span class="range-tick-label">2.0</span>
+                </span>
+                <span class="range-tick" style="--tick-position: 72.7273%"></span>
+                <span class="range-tick" style="--tick-position: 81.8182%"></span>
+                <span class="range-tick" style="--tick-position: 90.9091%"></span>
+                <span class="range-tick major" style="--tick-position: 100%">
+                  <span class="range-tick-label">3.0</span>
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="setting-block">
+            <label
+              class="field-label"
+              for="fixed-comment-size-trigger"
+              data-i18n="comment.fixedCommentSize.label"
+            >
+              Fixed Comment Size
+            </label>
+            <div class="option-select" id="fixed-comment-size-select">
+              <button
+                class="option-select-trigger"
+                id="fixed-comment-size-trigger"
+                type="button"
+                aria-haspopup="listbox"
+                aria-expanded="false"
+                aria-controls="fixed-comment-size-menu"
+              >
+                <span class="option-select-value" id="fixed-comment-size-value">36px</span>
+                <span class="option-select-caret" aria-hidden="true"></span>
+              </button>
+              <div class="option-select-menu" id="fixed-comment-size-menu" role="listbox" hidden>
+                <button class="option-select-item" type="button" data-value="12" role="option">12px</button>
+                <button class="option-select-item" type="button" data-value="16" role="option">16px</button>
+                <button class="option-select-item" type="button" data-value="20" role="option">20px</button>
+                <button class="option-select-item" type="button" data-value="24" role="option">24px</button>
+                <button class="option-select-item" type="button" data-value="28" role="option">28px</button>
+                <button class="option-select-item" type="button" data-value="32" role="option">32px</button>
+                <button class="option-select-item" type="button" data-value="36" role="option">36px</button>
+                <button class="option-select-item" type="button" data-value="40" role="option">40px</button>
+                <button class="option-select-item" type="button" data-value="44" role="option">44px</button>
+                <button class="option-select-item" type="button" data-value="48" role="option">48px</button>
+                <button class="option-select-item" type="button" data-value="56" role="option">56px</button>
+                <button class="option-select-item" type="button" data-value="64" role="option">64px</button>
+                <button class="option-select-item" type="button" data-value="72" role="option">72px</button>
+                <button class="option-select-item" type="button" data-value="80" role="option">80px</button>
+                <button class="option-select-item" type="button" data-value="96" role="option">96px</button>
+                <button class="option-select-item" type="button" data-value="112" role="option">112px</button>
+                <button class="option-select-item" type="button" data-value="128" role="option">128px</button>
+                <button class="option-select-item" type="button" data-value="160" role="option">160px</button>
+                <button class="option-select-item" type="button" data-value="200" role="option">200px</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="setting-block">
+            <label
+              class="field-label"
+              for="fixed-comment-duration"
+              data-i18n="comment.fixedDuration.label"
+            >
+              Fixed Comment Duration
+            </label>
+            <select class="select-input" id="fixed-comment-duration">
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+              <option value="9">9</option>
+              <option value="10">10</option>
+              <option value="11">11</option>
+              <option value="12">12</option>
+              <option value="13">13</option>
+              <option value="14">14</option>
+              <option value="15">15</option>
+              <option value="16">16</option>
+              <option value="17">17</option>
+              <option value="18">18</option>
+              <option value="19">19</option>
+              <option value="20">20</option>
+              <option value="21">21</option>
+              <option value="22">22</option>
+              <option value="23">23</option>
+              <option value="24">24</option>
+              <option value="25">25</option>
+              <option value="26">26</option>
+              <option value="27">27</option>
+              <option value="28">28</option>
+              <option value="29">29</option>
+              <option value="30">30</option>
+            </select>
+          </div>
+
+          <div class="setting-block">
+            <label
+              class="field-label"
+              for="flow-image-size-trigger"
+              data-i18n="comment.imageSize.label"
+            >
+              Image Size
+            </label>
+            <div class="option-select" id="flow-image-size-select">
+              <button
+                class="option-select-trigger"
+                id="flow-image-size-trigger"
+                type="button"
+                aria-haspopup="listbox"
+                aria-expanded="false"
+                aria-controls="flow-image-size-menu"
+              >
+                <span class="option-select-value" id="flow-image-size-value">72px</span>
+                <span class="option-select-caret" aria-hidden="true"></span>
+              </button>
+              <div class="option-select-menu" id="flow-image-size-menu" role="listbox" hidden>
+                <button class="option-select-item" type="button" data-value="16" role="option">16px</button>
+                <button class="option-select-item" type="button" data-value="24" role="option">24px</button>
+                <button class="option-select-item" type="button" data-value="32" role="option">32px</button>
+                <button class="option-select-item" type="button" data-value="40" role="option">40px</button>
+                <button class="option-select-item" type="button" data-value="48" role="option">48px</button>
+                <button class="option-select-item" type="button" data-value="56" role="option">56px</button>
+                <button class="option-select-item" type="button" data-value="64" role="option">64px</button>
+                <button class="option-select-item" type="button" data-value="72" role="option">72px</button>
+                <button class="option-select-item" type="button" data-value="80" role="option">80px</button>
+                <button class="option-select-item" type="button" data-value="96" role="option">96px</button>
+                <button class="option-select-item" type="button" data-value="112" role="option">112px</button>
+                <button class="option-select-item" type="button" data-value="128" role="option">128px</button>
+                <button class="option-select-item" type="button" data-value="160" role="option">160px</button>
+                <button class="option-select-item" type="button" data-value="192" role="option">192px</button>
+                <button class="option-select-item" type="button" data-value="224" role="option">224px</button>
+                <button class="option-select-item" type="button" data-value="256" role="option">256px</button>
+                <button class="option-select-item" type="button" data-value="320" role="option">320px</button>
+                <button class="option-select-item" type="button" data-value="384" role="option">384px</button>
+                <button class="option-select-item" type="button" data-value="480" role="option">480px</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./scripts/settings/index.js"></script>
+  </body>
+</html>
+
+

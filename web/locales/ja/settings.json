@@ -1,0 +1,98 @@
+﻿{
+  "meta": {
+    "title": "kiki - Settings"
+  },
+  "tabs": {
+    "general": "一般",
+    "streamkit": "StreamKit",
+    "comment": "コメント"
+  },
+  "general": {
+    "title": "一般",
+    "language": {
+      "label": "言語",
+      "options": {
+        "en": "英語",
+        "ja": "日本語"
+      },
+      "saved": "言語を更新しました。",
+      "saveFailed": "言語の更新に失敗しました: {{error}}"
+    },
+    "display": {
+      "label": "ディスプレイ",
+      "loading": "接続中のディスプレイを読み込んでいます...",
+      "empty": "接続中のディスプレイが見つかりません。",
+      "unavailable": "保存済みのディスプレイが見つかりません。",
+      "saved": "ディスプレイを更新しました。",
+      "saveFailed": "ディスプレイの更新に失敗しました: {{error}}",
+      "loadFailed": "接続中ディスプレイの取得に失敗しました: {{error}}"
+    }
+  },
+  "streamkit": {
+    "title": "StreamKit",
+    "openButton": "StreamKit を開く",
+    "urlLabel": "StreamKit Chat URL",
+    "urlPlaceholder": "https://streamkit.discord.com/overlay/chat/0000000000000000000/0000000000000000000",
+    "saveButton": "URLを保存",
+    "steps": {
+      "discord": "Discord デスクトップアプリを起動します。",
+      "launchPrefix": "下の",
+      "launchSuffix": "ボタンを押してサイトを開きます。",
+      "openPrefix": "次に",
+      "openSuffix": "を押します。",
+      "chatPrefix": "",
+      "chatMiddle": "を開き、",
+      "chatSuffix": "だけ設定します。",
+      "server": "Server",
+      "and": "と",
+      "textChannel": "Text Channel",
+      "copyPrefix": "右側に表示される次のURLから始まる全文をコピーします。",
+      "savePrefix": "そのURLを StreamKit Chat URL に貼り付けて、下の",
+      "saveSuffix": "を押します。"
+    },
+    "messages": {
+      "browserOpenFailed": "ブラウザの起動に失敗しました: {{error}}",
+      "urlSaved": "URLを保存しました。",
+      "urlSaveFailed": "URLの保存に失敗しました: {{error}}",
+      "savedUrlLoaded": "保存済みの URL を読み込みました。",
+      "savedUrlLoadFailed": "保存済み URL の読込に失敗しました: {{error}}"
+    },
+    "validation": {
+      "required": "URLを入力してください。",
+      "invalidFormat": "URL形式が不正です。",
+      "httpsOnly": "https の URL を入力してください。",
+      "invalidHost": "streamkit.discord.com の URL を入力してください。",
+      "invalidPath": "/overlay/chat/<server_id>/<channel_id> 形式の URL を入力してください。",
+      "valid": "有効な StreamKit Chat URL です。",
+      "unknownError": "URLを検証できませんでした。"
+    }
+  },
+  "comment": {
+    "title": "コメント",
+    "preview": {
+      "label": "プレビュー",
+      "play": "再生",
+      "note": "※ フルスクリーンモードで表示されている画面にはコメントが表示されない可能性があるため、ウィンドウフルスクリーンモードの使用を推奨します。"
+    },
+    "normalCommentSize": {
+      "label": "通常コメントサイズ"
+    },
+    "borderSize": {
+      "label": "縁取りサイズ"
+    },
+    "speed": {
+      "label": "速度"
+    },
+    "fixedDuration": {
+      "label": "固定コメント表示時間"
+    },
+    "fixedCommentSize": {
+      "label": "固定コメントサイズ (px)"
+    },
+    "imageSize": {
+      "label": "画像のサイズ"
+    }
+  }
+}
+
+

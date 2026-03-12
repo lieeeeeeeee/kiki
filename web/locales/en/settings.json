@@ -1,0 +1,97 @@
+﻿{
+  "meta": {
+    "title": "kiki - Settings"
+  },
+  "tabs": {
+    "general": "General",
+    "streamkit": "StreamKit",
+    "comment": "Comment"
+  },
+  "general": {
+    "title": "General",
+    "language": {
+      "label": "Language",
+      "options": {
+        "en": "English",
+        "ja": "Japanese"
+      },
+      "saved": "Language updated.",
+      "saveFailed": "Failed to update the language: {{error}}"
+    },
+    "display": {
+      "label": "Display",
+      "loading": "Loading connected displays...",
+      "empty": "No connected displays found.",
+      "unavailable": "Saved display is unavailable.",
+      "saved": "Display updated.",
+      "saveFailed": "Failed to update the display: {{error}}",
+      "loadFailed": "Failed to load connected displays: {{error}}"
+    }
+  },
+  "streamkit": {
+    "title": "StreamKit",
+    "openButton": "Open StreamKit",
+    "urlLabel": "StreamKit Chat URL",
+    "urlPlaceholder": "https://streamkit.discord.com/overlay/chat/0000000000000000000/0000000000000000000",
+    "saveButton": "Save URL",
+    "steps": {
+      "discord": "Launch the Discord desktop app.",
+      "launchPrefix": "Click the",
+      "launchSuffix": "button below to open the site.",
+      "openPrefix": "Click",
+      "openSuffix": ".",
+      "chatPrefix": "Open",
+      "chatMiddle": "and set only",
+      "chatSuffix": ".",
+      "server": "Server",
+      "and": "and",
+      "textChannel": "Text Channel",
+      "copyPrefix": "Copy the full URL shown on the right that starts with",
+      "savePrefix": "Paste it into StreamKit Chat URL, then click",
+      "saveSuffix": "below."
+    },
+    "messages": {
+      "browserOpenFailed": "Failed to open the browser: {{error}}",
+      "urlSaved": "The URL was saved.",
+      "urlSaveFailed": "Failed to save the URL: {{error}}",
+      "savedUrlLoaded": "Loaded the saved URL.",
+      "savedUrlLoadFailed": "Failed to load the saved URL: {{error}}"
+    },
+    "validation": {
+      "required": "Enter a URL.",
+      "invalidFormat": "Enter a valid URL.",
+      "httpsOnly": "Use an https URL.",
+      "invalidHost": "Use a streamkit.discord.com URL.",
+      "invalidPath": "Use the /overlay/chat/<server_id>/<channel_id> path format.",
+      "valid": "This StreamKit Chat URL is valid.",
+      "unknownError": "The URL could not be validated."
+    }
+  },
+  "comment": {
+    "title": "Comment",
+    "preview": {
+      "label": "Preview",
+      "play": "Play",
+      "note": "※ Comments may not appear on screens displayed in fullscreen mode, so windowed fullscreen mode is recommended."
+    },
+    "normalCommentSize": {
+      "label": "Normal Comment Size"
+    },
+    "borderSize": {
+      "label": "Border Size"
+    },
+    "speed": {
+      "label": "Speed"
+    },
+    "fixedDuration": {
+      "label": "Fixed Comment Duration"
+    },
+    "fixedCommentSize": {
+      "label": "Fixed Comment Size (px)"
+    },
+    "imageSize": {
+      "label": "Image Size"
+    }
+  }
+}
+

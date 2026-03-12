@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "title": "kiki - Connection"
+  },
+  "actions": {
+    "settings": "設定を開く",
+    "start": "開始",
+    "stop": "停止"
+  },
+  "phase": {
+    "missingConfig": "設定が必要",
+    "stopped": "待機中",
+    "connecting": "処理中",
+    "connected": "受信中",
+    "error": "エラー"
+  },
+  "status": {
+    "missingConfig": "設定画面で StreamKit Chat URL を保存してください。",
+    "stopped": "Discordとの通信は停止中です。",
+    "stoppedByUser": "Discordとの通信を停止しました。",
+    "error": "{{error}}",
+    "connecting": "Discordに接続しています...",
+    "connected": "Discordとの通信中です。"
+  }
+}

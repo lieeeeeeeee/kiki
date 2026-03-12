@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "title": "kiki - Connection"
+  },
+  "actions": {
+    "settings": "Open settings",
+    "start": "Start",
+    "stop": "Stop"
+  },
+  "phase": {
+    "missingConfig": "Setup needed",
+    "stopped": "Idle",
+    "connecting": "Working",
+    "connected": "Live",
+    "error": "Error"
+  },
+  "status": {
+    "missingConfig": "Save a StreamKit Chat URL in Settings.",
+    "stopped": "Discord communication is stopped.",
+    "stoppedByUser": "Stopped Discord communication.",
+    "error": "{{error}}",
+    "connecting": "Connecting to Discord...",
+    "connected": "Discord communication is active."
+  }
+}
