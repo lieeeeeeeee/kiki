@@ -35,3 +35,5 @@ src-tauri/target-codex-*/
 
 # Documentation
 /doc/
+
+/scripts/
